@@ -1,0 +1,1 @@
+Export trigger: Apple footer full-width fix.
