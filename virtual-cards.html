@@ -2986,6 +2986,29 @@ header {
   .virtual-card-world-section h2 { margin-bottom: 24px; }
 }
 </style>
+<style id="virtual-cards-following-sections">
+.virtual-card-world-section h2 .text-gradient-blue {
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+.sbp-blue-banner { overflow: hidden; }
+.sbp-blue-banner-inner { min-height: 260px; }
+.sbp-banner-image { max-width: 100%; }
+@media (max-width: 768px) {
+  .sbp-blue-banner { padding: 28px 0; }
+  .sbp-blue-banner-inner { min-height: 0; flex-direction: column; }
+  .sbp-banner-image { width: 100%; }
+  .sbp-banner-copy { position: relative; top: auto; left: auto; transform: none; width: 100%; padding: 22px 18px; color: var(--dark-navy); }
+  .sbp-blue-banner h2 { font-size: clamp(22px, 5vw, 28px); }
+  .sbp-blue-banner p { font-size: 15px; }
+  .sbp-blue-banner .desktop-break { display: none; }
+  .use-cases-grid { grid-template-columns: 1fr; }
+  .use-cases-section { padding: 64px 0; }
+}
+</style>
 </head>
 <body>
 <header>
@@ -3098,10 +3121,97 @@ header {
 </section>
 <section class="virtual-card-world-section">
   <div class="container">
-    <h2>Моментальный выпуск виртуальной карты из любой точки мира</h2>
+    <h2>Моментальный выпуск виртуальной карты <span class="text-gradient-blue">из любой точки мира</span></h2>
     <img src="assets/тимоша_сзади_карта.png" alt="Тимоша с виртуальной картой OpenPay">
   </div>
 </section>
+
+<section class="sbp-blue-banner">
+  <div class="container sbp-blue-banner-inner">
+    <div class="sbp-banner-copy">
+      <h2>Пополняйте карту по СБП картой любого<br class="desktop-break"> банка России</h2>
+      <p>Вы пополняете карту в ₽ по СБП (Система быстрых платежей)<br class="desktop-break"> и моментально получаете $ на виртуальную карту</p>
+    </div>
+    <img class="sbp-banner-image" src="assets/короткая_чо_это_нахуй.png" alt="Пополнение карты OpenPay через СБП">
+  </div>
+</section>
+<section class="use-cases-section">
+  <div class="container">
+    <h2 class="use-cases-title">
+      Подходит для оплаты любых<br>
+      зарубежных сервисов и покупок<br>
+      <span class="text-gradient-blue">в любой точке мира</span>
+    </h2>
+    <p class="use-cases-subtitle">
+      Наслаждайтесь финансовой свободой без обменников, криптовалют, наличных и заморочек
+    </p>
+    <div class="use-cases-grid">
+      <div class="use-case-card">
+        <div class="use-case-header">
+          <h3>Оплачивайте<br>любые нейросети</h3>
+          <div class="use-case-icon">
+            <svg fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+              <rect height="14" rx="2" width="20" x="2" y="5"></rect>
+              <line x1="2" x2="22" y1="10" y2="10"></line>
+            </svg>
+          </div>
+        </div>
+        <div class="use-case-content">
+          <div class="logo-stack">
+            <img alt="ChatGPT" src="assets/Chat_gpt_logo.png">
+            <img alt="DeepSeek" src="assets/deepseek_logo.png">
+            <img alt="Claude" src="assets/claude_logo.png">
+          </div>
+          <p class="use-case-desc">ChatGPT, Claude, Cursor и многие другие</p>
+        </div>
+      </div>
+      <div class="use-case-card">
+        <div class="use-case-header">
+          <h3>Оплачивайте<br>подписки</h3>
+          <div class="use-case-icon">
+            <svg fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewBox="0 0 24 24">
+              <path d="M20 6L9 17l-5-5"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="use-case-content">
+          <div class="logo-stack">
+            <img alt="Disney+" src="assets/disney_logo.jpg">
+            <img alt="Netflix" src="assets/netflix_logo.png">
+            <img alt="Discord" src="assets/discord_logo.png">
+          </div>
+          <p class="use-case-desc">Оплачивайте подписки на ваши любимые сервисы</p>
+        </div>
+      </div>
+      <div class="use-case-card">
+        <div class="use-case-header">
+          <h3>Оплачивайте ваши игры и пополняйте кошельки</h3>
+          <div class="use-case-icon">
+            <svg fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24">
+              <line x1="6" x2="10" y1="12" y2="12"></line>
+              <line x1="8" x2="8" y1="10" y2="14"></line>
+              <line x1="15" x2="15.01" y1="13" y2="13"></line>
+              <line x1="18" x2="18.01" y1="11" y2="11"></line>
+              <rect height="12" rx="2" width="20" x="2" y="6"></rect>
+            </svg>
+          </div>
+        </div>
+        <div class="use-case-content">
+          <div class="logo-stack">
+            <img alt="Steam" src="assets/steam_logo.png">
+            <img alt="Epic Games" src="assets/epic_games_logo.png">
+            <img alt="Xbox" src="assets/xbox_logo.png">
+          </div>
+          <p class="use-case-desc">Пополняйте кошельки и покупайте игры в пару кликов</p>
+        </div>
+      </div>
+    </div>
+    <div class="use-cases-cta">
+      <button class="btn-primary-large" onclick="window.location.href='/card-order'">Выпустить зарубежную карту</button>
+    </div>
+  </div>
+</section>
+
 <script defer src="/static/js/auth.js"></script>
 </body>
 </html>
