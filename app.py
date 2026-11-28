@@ -77,6 +77,10 @@ def foreign_services_page():
 def neural_networks_page():
     return send_from_directory(BASE, 'neural-networks.html')
 
+@app.get('/streamings')
+def streamings_page():
+    return send_from_directory(BASE, 'streamings.html')
+
 @app.get('/ai-developer-tools')
 def ai_developer_tools_page():
     return send_from_directory(BASE, 'ai-developer-tools.html')
