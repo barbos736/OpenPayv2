@@ -2720,6 +2720,51 @@ main.faq-page.openpay-faq {
 @media(max-width:760px){.neural-hero{min-height:660px;padding:34px 0 0}.neural-hero-inner{min-height:620px}.neural-hero h1{font-size:34px;letter-spacing:-.8px}.neural-hero p{font-size:15px}.neural-hero .service-hero-cta{min-height:54px;font-size:15px}.neural-hero .service-terminal-image{height:340px;width:125%;left:50%}.neural-hero .service-subscriptions-card{left:2%;top:294px;width:145px}}
 @media(max-width:600px){.neural-hero{padding:34px 0 0}.neural-hero h1{letter-spacing:-1px}.neural-catalog{padding:38px 0 44px}.neural-catalog-grid{width:calc(100% - 28px);grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.neural-service-card{height:86px;padding:12px;border-radius:13px}.neural-info{padding:38px 18px 46px}.neural-info p{font-size:15px;line-height:1.7}}
 </style>
+
+
+<style id="openpay-unified-violet-hover">
+/* Единая фиолетовая подсветка пунктов меню во всех шапках OpenPay */
+header .nav-links > a:hover,
+header .nav-links > a:focus-visible,
+header .nav-links > div > a:hover,
+header .nav-links > div > a:focus-visible,
+header .nav-links .about-dropdown-menu a:hover,
+header .nav-links .about-dropdown-menu a:focus-visible,
+header .nav-links .foreign-nav-trigger:hover,
+header .nav-links .foreign-nav-trigger:focus-visible,
+header .nav-links .foreign-nav-menu a:hover,
+header .nav-links .foreign-nav-menu a:focus-visible,
+header .nav-links .foreign-nav-item:hover,
+header .nav-links .foreign-nav-item:focus-visible,
+header .nav-links .foreign-nav-submenu a:hover,
+header .nav-links .foreign-nav-submenu a:focus-visible {
+  color: var(--primary-violet, #6D28D9) !important;
+  background-color: rgba(109, 40, 217, .055) !important;
+}
+header .nav-links .foreign-nav-item.has-submenu:hover,
+header .nav-links .foreign-nav-item.has-submenu:focus-within,
+header .nav-links .foreign-nav-item.has-submenu:hover .foreign-nav-parent-link,
+header .nav-links .foreign-nav-item.has-submenu:focus-within .foreign-nav-parent-link {
+  color: var(--primary-violet, #6D28D9) !important;
+  background-color: rgba(109, 40, 217, .055) !important;
+}
+header .nav-links .foreign-nav-submenu a:hover,
+header .nav-links .foreign-nav-submenu a:focus-visible {
+  color: var(--primary-violet, #6D28D9) !important;
+  background-color: rgba(109, 40, 217, .075) !important;
+}
+</style>
+
+
+<style id="neural-stats-white-background">
+.neural-stats.service-user-stats,
+.neural-stats.service-user-stats .user-stats {
+  background: #fff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+</style>
+
 <style id="openpay-canonical-header">
 header {
             position: fixed;
@@ -2910,50 +2955,6 @@ header {
 }
 
 </style>
-
-<style id="openpay-unified-violet-hover">
-/* Единая фиолетовая подсветка пунктов меню во всех шапках OpenPay */
-header .nav-links > a:hover,
-header .nav-links > a:focus-visible,
-header .nav-links > div > a:hover,
-header .nav-links > div > a:focus-visible,
-header .nav-links .about-dropdown-menu a:hover,
-header .nav-links .about-dropdown-menu a:focus-visible,
-header .nav-links .foreign-nav-trigger:hover,
-header .nav-links .foreign-nav-trigger:focus-visible,
-header .nav-links .foreign-nav-menu a:hover,
-header .nav-links .foreign-nav-menu a:focus-visible,
-header .nav-links .foreign-nav-item:hover,
-header .nav-links .foreign-nav-item:focus-visible,
-header .nav-links .foreign-nav-submenu a:hover,
-header .nav-links .foreign-nav-submenu a:focus-visible {
-  color: var(--primary-violet, #6D28D9) !important;
-  background-color: rgba(109, 40, 217, .055) !important;
-}
-header .nav-links .foreign-nav-item.has-submenu:hover,
-header .nav-links .foreign-nav-item.has-submenu:focus-within,
-header .nav-links .foreign-nav-item.has-submenu:hover .foreign-nav-parent-link,
-header .nav-links .foreign-nav-item.has-submenu:focus-within .foreign-nav-parent-link {
-  color: var(--primary-violet, #6D28D9) !important;
-  background-color: rgba(109, 40, 217, .055) !important;
-}
-header .nav-links .foreign-nav-submenu a:hover,
-header .nav-links .foreign-nav-submenu a:focus-visible {
-  color: var(--primary-violet, #6D28D9) !important;
-  background-color: rgba(109, 40, 217, .075) !important;
-}
-</style>
-
-
-<style id="neural-stats-white-background">
-.neural-stats.service-user-stats,
-.neural-stats.service-user-stats .user-stats {
-  background: #fff !important;
-  background-image: none !important;
-  box-shadow: none !important;
-}
-</style>
-
 </head>
 <body>
 <header>
@@ -2970,23 +2971,23 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 <a class="foreign-nav-parent-link" href="/foreign-services">Оплата зарубежных сервисов</a><span aria-hidden="true" class="foreign-nav-sub-chevron"></span>
 <div class="foreign-nav-submenu">
 <a href="/neural-networks">Нейросети</a>
-<a href="/ai-developer-tools">AI-инструменты для программистов</a>
+<a href="/category-placeholder?name=AI-инструменты%20для%20программистов">AI-инструменты для программистов</a>
 <a href="/streamings">Стриминги</a>
 <a href="/apple-services">Сервисы Apple</a>
 <a href="/google-services">Сервисы Google</a>
 <a href="/chinese-services.html">Китайские сервисы</a>
 <a href="/advertising-cabinets.html">Рекламные кабинеты</a>
-
+<a href="/cloud-services-api.html">Облачные сервисы и API</a>
 </div>
 </div>
-
+<a class="foreign-nav-item" href="/category-placeholder?name=Виртуальные%20карты">Виртуальные карты</a>
 </div>
 </div>
 <div class="about-dropdown">
 <a aria-haspopup="true" class="about-dropdown-toggle" href="about.html">О нас <span aria-hidden="true" class="about-chevron"></span></a>
 <div class="about-dropdown-menu"><a href="faq.html">Часто задаваемые вопросы</a><a href="contacts.html">Контакты</a><a href="#complaint">Жалоба директору</a></div>
 </div>
-
+<a href="/category-placeholder?name=Блог">Блог</a>
 </nav>
 <div class="header-actions">
 <button class="btn-outline">
