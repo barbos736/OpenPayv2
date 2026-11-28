@@ -15,7 +15,11 @@ jobs:
       - name: Checkout temporary branch
         uses: actions/checkout@v4
       - name: Build project ZIP
-        run: git archive --format=zip --output="$RUNNER_TEMP/OpenPayv2-streamings-ready.zip" HEAD
+        run: |
+          mkdir -p "$RUNNER_TEMP/openpay-package"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/openpay-package" --exclude='.github'
+          cd "$RUNNER_TEMP/openpay-package"
+          zip -qr "$RUNNER_TEMP/OpenPayv2-streamings-ready.zip" .
       - name: Upload ZIP artifact
         uses: actions/upload-artifact@v4
         with:
