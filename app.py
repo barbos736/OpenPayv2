@@ -81,6 +81,10 @@ def neural_networks_page():
 def streamings_page():
     return send_from_directory(BASE, 'streamings.html')
 
+@app.get('/apple-services')
+def apple_services_page():
+    return send_from_directory(BASE, 'apple-services.html')
+
 @app.get('/ai-developer-tools')
 def ai_developer_tools_page():
     return send_from_directory(BASE, 'ai-developer-tools.html')
