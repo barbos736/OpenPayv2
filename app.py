@@ -85,6 +85,10 @@ def streamings_page():
 def apple_services_page():
     return send_from_directory(BASE, 'apple-services.html')
 
+@app.get('/google-services')
+def google_services_page():
+    return send_from_directory(BASE, 'google-services.html')
+
 @app.get('/ai-developer-tools')
 def ai_developer_tools_page():
     return send_from_directory(BASE, 'ai-developer-tools.html')
