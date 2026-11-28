@@ -2955,6 +2955,37 @@ header {
 }
 
 </style>
+<style id="virtual-card-world-section-styles">
+.virtual-card-world-section {
+  padding: 72px 20px 96px;
+  text-align: center;
+  background: #fff;
+}
+.virtual-card-world-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.virtual-card-world-section h2 {
+  max-width: 950px;
+  margin: 0 auto 36px;
+  color: var(--dark-navy, #0A2540);
+  font-size: clamp(28px, 3.6vw, 46px);
+  line-height: 1.18;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.virtual-card-world-section img {
+  display: block;
+  width: min(100%, 1050px);
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+@media (max-width: 640px) {
+  .virtual-card-world-section { padding: 48px 16px 64px; }
+  .virtual-card-world-section h2 { margin-bottom: 24px; }
+}
+</style>
 </head>
 <body>
 <header>
@@ -3064,6 +3095,12 @@ header {
 </div>
 </div>
 </div>
+</section>
+<section class="virtual-card-world-section">
+  <div class="container">
+    <h2>Моментальный выпуск виртуальной карты из любой точки мира</h2>
+    <img src="assets/тимоша_сзади_карта.png" alt="Тимоша с виртуальной картой OpenPay">
+  </div>
 </section>
 <script defer src="/static/js/auth.js"></script>
 </body>
