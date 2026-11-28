@@ -1,0 +1,27 @@
+name: Temporary OpenPay ZIP export
+on:
+  push:
+    branches:
+      - tmp/openpayv2-zip-export-20261128
+    paths:
+      - .github/workflows/export-zip.yml
+      - '**'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout temporary branch
+        uses: actions/checkout@v4
+      - name: Build project ZIP
+        run: |
+          zip -r OpenPayv2-streamings-ready.zip . \
+            -x '.git/*' '.github/*' '**/__pycache__/*' '*.pyc' 'data/*.db'
+      - name: Upload ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenPayv2-streamings-ready
+          path: OpenPayv2-streamings-ready.zip
+          if-no-files-found: error
+          retention-days: 1
