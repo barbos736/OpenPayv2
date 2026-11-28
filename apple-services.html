@@ -2699,10 +2699,10 @@ main.faq-page.openpay-faq {
 .neural-catalog .catalog-title{font-size:clamp(30px,4vw,44px);line-height:1.16;letter-spacing:-1px;font-weight:750;color:#101828;margin:0 0 12px}
 .neural-catalog .catalog-title span{background:linear-gradient(100deg,#6D28D9,#0066FF);-webkit-background-clip:text;background-clip:text;color:transparent}
 .neural-catalog .catalog-subtitle{color:#667085;font-size:16px;margin:0}
-.neural-catalog-grid{width:min(100% - 48px,1180px);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.neural-catalog-grid{width:min(100% - 48px,1180px);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:14px;row-gap:26px}
 .neural-service-card{height:104px;display:flex;align-items:center;justify-content:center;padding:16px;border:1px solid #e3e7ef;border-radius:16px;background:#fff;transition:transform .2s,border-color .2s,box-shadow .2s}
 .neural-service-card:hover{transform:translateY(-2px);border-color:#c8b7f4;box-shadow:0 8px 22px rgba(50,45,100,.08)}
-.neural-service-card img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.neural-service-card img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;transform:scale(1.5)}
 .neural-info{padding:54px 20px 64px;background:#f8f9fc}
 .neural-info-inner{max-width:1060px;margin:0 auto}
 .neural-info h2{margin:0 0 20px;color:#101828;font-size:clamp(27px,3.4vw,38px);line-height:1.2;letter-spacing:-.7px}
@@ -3013,32 +3013,24 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 <section class="neural-stats service-user-stats"><div class="user-stats"><img alt="Пользователи" class="avatars-collage" src="assets/colage_avatars.png"/><span class="user-count"><strong>1 000+</strong> активных пользователей сервиса</span></div></section>
 <section class="neural-catalog"><div class="catalog-header"><h2 class="catalog-title">Каталог сервисов</h2><p class="catalog-subtitle">Выберите сервис, который хотите оплачивать</p></div><div class="neural-catalog-grid" id="neuralCatalogGrid"></div></section>
 <section class="neural-info"><div class="neural-info-inner">
-<h2>Смотрите любимые фильмы, сериалы и музыку без ограничений с помощью нашей виртуальной карты</h2>
-<p>Мы помогаем оплачивать зарубежные стриминговые сервисы из России с помощью виртуальной карты, которую можно выпустить за несколько минут и пополнить рублями через СБП. Такой формат подходит для регулярных подписок и удобен тем, что вам не нужно разбираться с криптовалютой, обменниками или сложными обходными схемами: вы пополняете карту привычным способом и используете её для оплаты любимых платформ.</p>
+<h2>Оплачивайте подписки и сервисы Apple из России быстро и удобно</h2>
+<p>Сервисы Apple остаются важной частью повседневного использования iPhone, iPad и Mac, но российские карты больше не подходят для стандартной оплаты в экосистеме Apple. OpenPay помогает разобраться с доступными способами оплаты: виртуальную карту можно оформить онлайн и пополнить рублями через СБП. Возможность её использования для конкретной подписки зависит от требований Apple, типа карты и региона вашего Apple Account.</p>
 <button class="neural-more" id="neuralMoreButton" type="button" aria-expanded="false" aria-controls="neuralDetails">Подробнее <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
 <div class="neural-details" id="neuralDetails" hidden>
-<p>С нашей картой можно оплачивать популярные сервисы для музыки, видео и контента, которые нужны каждый день. Среди них:</p>
+<p>Через OpenPay удобно оплачивать основные сервисы Apple, которые чаще всего нужны пользователям:</p>
 <ul>
-<li><strong>Netflix</strong></li>
-<li><strong>YouTube Premium</strong></li>
-<li><strong>YouTube Music</strong></li>
+<li><strong>App Store</strong></li>
 <li><strong>Apple Music</strong></li>
-<li><strong>HBO Max</strong></li>
-<li><strong>Amazon Prime Video</strong></li>
-<li><strong>Crunchyroll</strong></li>
-<li><strong>Spotify Premium</strong></li>
-<li><strong>Tidal</strong></li>
-<li><strong>Deezer</strong></li>
-<li><strong>SoundCloud Pro</strong></li>
-<li><strong>Pandora</strong></li>
-<li><strong>Audible</strong></li>
-<li><strong>Scribd</strong></li>
+<li><strong>iCloud+</strong></li>
+<li><strong>Apple Arcade</strong></li>
+<li><strong>Apple TV+</strong></li>
+<li><strong>Apple One</strong></li>
 </ul>
-<p>Такой список особенно важен для пользователей, которые хотят оплачивать сразу несколько подписок одной картой и не искать отдельное решение под каждый сервис.</p>
-<p>Выпуск карты занимает несколько минут, а пополнение происходит через СБП с российских банков. После этого карту можно использовать для оплаты подписок на фильмы, сериалы, музыку, аудиокниги и другой контент. Это удобно, когда нужно быстро продлить Netflix, подключить YouTube Premium, оплатить Apple Music или вернуть доступ к зарубежному сервису, который не принимает российские карты напрямую.</p>
-<p>Для стриминговых сервисов важна совместимость карты с международными платёжными системами, поэтому мы поддерживаем 3D Secure и помогаем с оплатой сервисов, где требуется дополнительная проверка транзакции. Кроме того, у части платформ могут быть свои условия: регион аккаунта, способ оформления подписки, привязка через Apple ID, Google Play или использование VPN. В таких случаях важно не просто иметь карту, а понимать, как корректно пройти оплату с учётом особенностей конкретного сервиса.</p>
-<p>Мы делаем этот процесс понятным и предсказуемым: поддержка OpenPay помогает разобраться с оплатой, а все транзакции можно контролировать прозрачно. Это особенно важно для подписок, которые продлеваются автоматически каждый месяц. Пользователь понимает, как пополнять карту, когда ждать списание и что делать, если сервис отклонил платёж из-за региональных настроек или особенностей аккаунта.</p>
-<p>Сервисом уже пользуются более 1 000 активных пользователей. Карта OpenPay помогает оплачивать зарубежные платформы для видео, музыки, аудиокниг и другого контента из России. Для страницы о стриминговых подписках это важный аргумент: пользователь получает не разовое решение под один сервис, а удобный способ управлять оплатой нескольких зарубежных подписок одной картой.</p>
+<p>Одной картой можно оплачивать несколько подписок Apple, если выбранный способ оплаты принимается для вашего Apple Account и на балансе достаточно средств для всех списаний. Так удобнее контролировать расходы на музыку, облачное хранилище, игры и другие сервисы в одном месте.</p>
+<p>Важно учитывать, что покупки и подписки в экосистеме Apple обычно оплачиваются через способы оплаты, указанные в настройках Apple Account. Apple Pay и Apple Wallet — отдельные продукты: добавление карты в Wallet само по себе не означает, что её можно использовать для оплаты подписок Apple. Доступные способы оплаты и требования к платёжным данным зависят от страны или региона аккаунта.</p>
+<p>Поэтому перед пополнением карты проверьте актуальные требования Apple для региона вашего Apple Account и убедитесь, что выбранный способ оплаты подходит для него. Не стоит менять регион аккаунта на США или другую страну без проверки требований: Apple может запросить платёжные данные и адрес, соответствующие выбранному региону. OpenPay не гарантирует, что конкретная карта будет принята Apple во всех регионах и для всех типов платежей.</p>
+<p>Если Apple принимает карту для вашего региона, её можно добавить в способы оплаты Apple Account и использовать для доступных покупок и подписок. Пополнение карты через СБП и дальнейшие списания зависят от условий OpenPay, Apple и конкретного сервиса. Для регулярных платежей заранее проверяйте дату продления и наличие достаточного баланса.</p>
+<p>Если карта не добавляется или платёж отклоняется, проверьте регион Apple Account, точность платёжных данных и требования Apple к способам оплаты. При необходимости обратитесь в поддержку OpenPay через официальный канал: мы поможем разобраться с доступной информацией по операции. Не передавайте сотрудникам поддержки пароли, CVC-код и полные реквизиты карты.</p>
 </div></div></section>
 </main>
 <section aria-labelledby="openpay-advantages-title" class="openpay-advantages">
@@ -3052,7 +3044,7 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 <img alt="Поддержка OpenPay" class="oa-cover" loading="lazy" src="assets/Тимоша_поддержка24на8.jpg"/>
 </div>
 <div class="oa-card oa-card-logos">
-<h3>Оплачивайте тысячи<br/>сервисов по всему миру</h3>
+<h3>Оплачивайте зарубежные<br/>сервисы с OpenPay</h3>
 <div aria-label="DeepSeek, Grok, Qwen, Kling AI, Lovable и Windsurf" class="oa-logo-stack">
 <div class="oa-logo-circle"><img alt="DeepSeek" loading="lazy" src="assets/deepseek_logo.png"/></div>
 <div class="oa-logo-circle"><img alt="Grok" loading="lazy" src="services/0082_Карта_для_Grok.webp"/></div>
@@ -3117,7 +3109,7 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 <div class="openpay-footer-main">
 <div class="openpay-footer-company-column">
 <a aria-label="OpenPay - главная страница" href="index.html"><img alt="OpenPay" class="openpay-footer-logo" src="assets/openpay_logo_name.png"/></a>
-<p class="openpay-footer-description">Современные платёжные решения для удобной оплаты зарубежных сервисов и покупок по всему миру.</p>
+<p class="openpay-footer-description">OpenPay — удобный способ организовать оплату зарубежных онлайн-сервисов.</p>
 <div class="openpay-footer-company">
 <p>Общество с ограниченной<br/>ответственностью «Название»</p>
 <p>ИНН: 11111111</p><p>КПП: 111111111</p><p>ОГРН/ОГРНИП: 11111111111</p>
